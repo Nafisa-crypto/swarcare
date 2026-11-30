@@ -15,26 +15,6 @@ SwarCare is a full-stack web application with **26 modules** covering every aspe
 - Voice assistant (English, Hindi, Telugu)
 - Multilingual interface
 
-## 🚀 Quick Start
-
-### One-click start (Windows):
-```
-Double-click: start.bat
-```
-
-### Manual start:
-```bash
-# Terminal 1 — Backend
-cd backend
-npm install
-node server.js
-
-# Terminal 2 — Frontend
-cd frontend
-npm install
-npm run dev
-```
-
 ### Open in browser:
 ```
 http://localhost:5173
