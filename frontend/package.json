@@ -4,7 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "deploy": "git push origin `git subtree split --prefix dist main`:gh-pages --force",
+    "deploy": "git subtree split --prefix dist main -b gh-pages-temp && git push origin gh-pages-temp:gh-pages --force && git branch -D gh-pages-temp",
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
