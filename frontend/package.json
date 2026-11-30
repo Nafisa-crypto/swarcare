@@ -4,6 +4,7 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "deploy": "git push origin `git subtree split --prefix dist main`:gh-pages --force",
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
